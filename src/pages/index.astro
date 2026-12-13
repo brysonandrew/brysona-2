@@ -1,0 +1,99 @@
+---
+import "@fontsource-variable/geist/wght.css";
+import "@fontsource-variable/geist/wght-italic.css";
+import "../styles/global.css";
+
+const earlierWork = "https://cerulean-choux-149d28.netlify.app";
+const email = "andrew@brysona.dev";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#131513" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Andrew B.</title>
+    <meta
+      name="description"
+      content="I build web products and I look after them once they are live. This page is the work from 2025 and 2026."
+    />
+  </head>
+  <body>
+    <article class="page">
+      <header>
+        <h1>Andrew B.</h1>
+        <p class="lede">
+          I build web products and I look after them once they are live. This page is the work from 2025 and 2026.
+        </p>
+      </header>
+
+      <section>
+        <h2>RioLink</h2>
+        <p class="when">Repurpose · April 2026 – now</p>
+        <p>
+          I built the editor creators use, and the layer between that editor and the API. I have been the front-end and middle-layer developer on RioLink, Repurpose’s link-in-bio. Other teams owned the API and the deploys.
+        </p>
+        <p>
+          The product has just been released. Creators set up pages, links, images, Stories, and their connected platforms, and a fan visits the public page. I got sign-on working between the main Repurpose app and the editor, so a user arrives already signed in.
+        </p>
+        <p>
+          I wrote the stories from the spec and the design, built them test-first, in small pull requests, and checked each card against the acceptance criteria before it went to QA.
+        </p>
+      </section>
+
+      <section>
+        <h2>Stikky</h2>
+        <p class="when">August 2025 – now</p>
+        <p>
+          I work with Stikky in a support role for Dogtainers, a group of companies that ship pets internationally. When something breaks, I handle it. The environment is AWS, GitHub, and MongoDB, and I work in WordPress as well.
+        </p>
+        <p>
+          The large piece of work was moving the sites off Gatsby. For Doolittles I did the whole migration onto WordPress. For Dogtainers, another team built the WordPress pages, and I took the AWS side: keeping the system running, and the parts that were harder to move. I handle the quoting form and the online booking form.
+        </p>
+        <p>
+          Two of the companies run their quoting in monday.com. One uses Make.com. I connect that quoting to SharePoint and the rest of the Microsoft environment.
+        </p>
+      </section>
+
+      <section>
+        <h2>Insurgence</h2>
+        <p class="when">March – November 2025</p>
+        <p>
+          I contracted as a web developer for Insurgence, an Australian AI consultancy. The work was front end, in Vue and React, and it arrived as the team needed it.
+        </p>
+        <p>
+          For a major university sitting on a large archive of old records, AI engineers turned those records into JSON. I built the front end that took that JSON and laid it into a PDF template, then saved the file to SharePoint. That job, and a lot of the work around it, ran on Microsoft Azure.
+        </p>
+        <p>
+          I also built parts of an admin dashboard for a pharmaceutical company, including its settings page. A custom chat interface got as far as a working API and then stopped, because the client chose an enterprise product instead.
+        </p>
+        <p>
+          I wrote the code myself. When I used AI, it was ChatGPT: a snippet at a time, pasted back into the file.
+        </p>
+      </section>
+
+      <section>
+        <h2>How I work</h2>
+        <p>
+          I start from something written down. A spec, then a design I can compare to the last one, then a test, then a small change. I check the result against what we agreed before I hand it on.
+        </p>
+        <p>
+          The tools changed over this period. At Insurgence I wrote the code and used ChatGPT a snippet at a time. Later, with Repurpose and with Stikky, a coding agent does more of the typing. I still read what it did, and I still own the result.
+        </p>
+        <p>
+          Outside the job I practice the same way. Martial arts is repetition and a correction you cannot argue with. Music, inventing, and fixing things myself are the same habit: make the thing, and understand it because you made it.
+        </p>
+      </section>
+
+      <footer class="closing">
+        <p>
+          Before 2025 I spent ten years building production interfaces. That <a href={earlierWork}>earlier work</a> is still online.
+        </p>
+        <p class="email">
+          <a href={`mailto:${email}`}>{email}</a>
+        </p>
+      </footer>
+    </article>
+  </body>
+</html>

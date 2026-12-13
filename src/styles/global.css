@@ -1,0 +1,117 @@
+:root {
+  --ground: #131513;
+  --ink: #ebe6dc;
+  --rule: #2c3828;
+  --link: #d4f5a0;
+  --measure: 40rem;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ground);
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: "Geist Variable", Geist, ui-sans-serif, system-ui, sans-serif;
+  font-weight: 420;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--link);
+  color: var(--ground);
+}
+
+.page {
+  width: min(var(--measure), calc(100% - 2.5rem));
+  margin-inline: auto;
+  padding-top: clamp(4.75rem, 16vh, 9rem);
+  padding-bottom: clamp(4.5rem, 12vh, 8rem);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 6vw, 3.75rem);
+  font-weight: 520;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.lede {
+  margin: 1.25rem 0 0;
+  max-width: 36rem;
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 420;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+section,
+.closing {
+  margin-top: 3.4rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--rule);
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.when {
+  margin: 0.3rem 0 1.05rem;
+  color: #9a948a;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+p {
+  margin: 0 0 1.05rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+section p:last-child,
+.closing p:last-child {
+  margin-bottom: 0;
+}
+
+.email {
+  margin-top: 1.4rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, var(--link) 65%, transparent);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--link);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
