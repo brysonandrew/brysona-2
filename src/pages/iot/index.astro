@@ -1,0 +1,21 @@
+---
+import Page from "../../layouts/Page.astro";
+import Tri from "../../components/Tri.astro";
+import IotCatalogue from "../../components/IotCatalogue.astro";
+---
+
+<Page
+  title="IoT"
+  description="Things that can go in during a renovation, with Action part prices and a guide for fitting."
+>
+  <header>
+    <h1>IoT</h1>
+    <Tri
+      lede
+      en="Things that can go in while a place is being renovated. The part price is from Action. The fitting price is a guide for the time on site, not a quote."
+      pl="Rzeczy, które mogą wejść, kiedy miejsce i tak jest remontowane. Cena części jest z Action. Cena montażu to orientacja za czas na miejscu, nie wycena."
+      uk="Речі, які можна поставити, коли приміщення й так ремонтують. Ціна речі з Action. Ціна монтажу — орієнтир за час на місці, не кошторис."
+    />
+  </header>
+  <IotCatalogue audience="client" />
+</Page>

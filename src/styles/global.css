@@ -74,6 +74,14 @@ h2 {
   line-height: 1.2;
 }
 
+h3 {
+  margin: 2.4rem 0 0;
+  font-size: 1.2rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
 .when {
   margin: 0.3rem 0 1.05rem;
   color: #9a948a;

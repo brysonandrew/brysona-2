@@ -1,0 +1,17 @@
+---
+interface Props {
+  en: string;
+  pl: string;
+  uk: string;
+  lede?: boolean;
+}
+
+const { en, pl, uk, lede = false } = Astro.props;
+---
+
+<p class="lang">English</p>
+<p class:list={[lede && "lede"]} lang="en">{en}</p>
+<p class="lang">Polski</p>
+<p class:list={[lede && "lede"]} lang="pl">{pl}</p>
+<p class="lang">Українська</p>
+<p class:list={[lede && "lede"]} lang="uk">{uk}</p>

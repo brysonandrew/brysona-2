@@ -1,0 +1,34 @@
+---
+import "@fontsource-variable/geist/wght.css";
+import "@fontsource-variable/geist/wght-italic.css";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const email = "andrew@brysona.dev";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#131513" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <article class="page">
+      <slot />
+      <footer class="closing">
+        <p><a href="/">Andrew B.</a></p>
+        <p class="email"><a href={`mailto:${email}`}>{email}</a></p>
+      </footer>
+    </article>
+  </body>
+</html>

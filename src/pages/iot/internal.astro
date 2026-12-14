@@ -1,0 +1,114 @@
+---
+import Page from "../../layouts/Page.astro";
+import Tri from "../../components/Tri.astro";
+import IotCatalogue from "../../components/IotCatalogue.astro";
+import { actionShop } from "../../data/iot";
+---
+
+<Page
+  title="IoT internal"
+  description="For the renovator: how a job runs, where to buy, and the commission on each line."
+>
+  <header>
+    <h1>IoT internal</h1>
+    <Tri
+      lede
+      en="This page is for you. It has how a job runs, where to buy, and your commission. The client page is the same list, without this."
+      pl="Ta strona jest dla ciebie. Jest tu, jak idzie zlecenie, gdzie kupować i twoja prowizja. Strona dla klienta to ta sama lista, bez tego."
+      uk="Ця сторінка для тебе. Тут є, як іде робота, де купувати і твоя комісія. Сторінка для клієнта — той самий список, без цього."
+    />
+    <p><a href="/iot">/iot</a></p>
+  </header>
+
+  <section>
+    <h2>How a job runs</h2>
+    <p class="when">Jak idzie zlecenie · Як іде робота</p>
+    <Tri
+      en="You are already in the house. You mention the item that fits the work you are doing. If the client wants it, you introduce me."
+      pl="Jesteś już w domu. Mówisz o tym, co pasuje do roboty, którą i tak robisz. Jeśli klient tego chce, przedstawiasz mnie."
+      uk="Ти вже в домі. Кажеш про те, що пасує до роботи, яку ти й так робиш. Якщо клієнт хоче, ти знайомиш мене з ним."
+    />
+    <Tri
+      en="I ask the technical questions and send a quote. We agree the split before we take the job. I fit it and set it up. The building work stays with you."
+      pl="Ja zadaję pytania techniczne i wysyłam wycenę. Zanim weźmiemy zlecenie, ustalamy podział. Ja montuję i ustawiam. Prace budowlane zostają przy tobie."
+      uk="Я ставлю технічні питання і надсилаю кошторис. Перш ніж братися за роботу, домовляємося про поділ. Я монтую і налаштовую. Будівельні роботи лишаються за тобою."
+    />
+  </section>
+
+  <section>
+    <h2>Prices</h2>
+    <p class="when">Ceny · Ціни</p>
+    <Tri
+      en={`Part prices are the shelf prices on Action, LSC Smart Connect, on 14 December 2026. Labor is a theoretical price for the time while you are already there. It is not a quote. Your commission is 20% of the Action price plus the labor, on every line, rounded to the grosz. The client page shows the part and the fitting. It does not show the commission.`}
+      pl="Ceny części to ceny z półki w Action, LSC Smart Connect, z 14 grudnia 2026. Robocizna to teoretyczna cena za czas, kiedy i tak tam jesteś. To nie jest wycena. Twoja prowizja to 20% ceny z Action plus robocizna, od każdej pozycji, zaokrąglone do grosza. Strona dla klienta pokazuje część i montaż. Nie pokazuje prowizji."
+      uk="Ціни на речі — це ціни з полиці Action, LSC Smart Connect, на 14 грудня 2026. Вартість роботи теоретична: це час, коли ти й так там є. Це не кошторис. Твоя комісія — 20% ціни з Action плюс робота, з кожної позиції, заокруглено до гроша. Сторінка для клієнта показує річ і монтаж. Комісії не показує."
+    />
+    <p>
+      <a href={actionShop}>Action, LSC Smart Connect</a>
+    </p>
+    <Tri
+      en="Action does not list a leak sensor, a door sensor, or a blind motor on this shelf, so those are not in the shared list."
+      pl="Action nie ma na tej półce czujnika zalania, czujnika drzwi ani silnika do rolety, więc tych rzeczy nie ma na wspólnej liście."
+      uk="В Action на цій полиці немає датчика протікання, дверного датчика і мотора для жалюзі, тож їх немає у спільному списку."
+    />
+  </section>
+
+  <section>
+    <h2>Where to buy</h2>
+    <p class="when">Gdzie kupować · Де купувати</p>
+    <Tri
+      en="Action first. If a bulb, a plug, or a strip does the job, stop there."
+      pl="Najpierw Action. Jeśli żarówka, wtyczka albo taśma załatwia sprawę, na tym koniec."
+      uk="Спершу Action. Якщо лампа, розетка чи стрічка закриває справу, на цьому кінець."
+    />
+    <Tri
+      en="Botland second, and only when the job needs a wire, a leak sensor, or a blind motor. Look at Shelly, then BleBox. It is a second app, and some parts are on order rather than on the shelf."
+      pl="Botland drugi, i tylko kiedy robota potrzebuje przewodu, czujnika zalania albo silnika do rolety. Patrz na Shelly, potem BleBox. To druga aplikacja, a część rzeczy jest na zamówienie, nie na półce."
+      uk="Botland другий, і лише коли робота потребує проводу, датчика протікання або мотора для жалюзі. Дивись Shelly, потім BleBox. Це другий застосунок, і частина речей під замовлення, не на полиці."
+    />
+    <Tri
+      en="Leroy Merlin, Castorama, or OBI when you are already in the shop and Botland is out. IKEA when the client wants something they already understand. Allegro only from a named seller, when the others do not have it. Morele for an ordinary plug or camera, rarely first. AliExpress stays off the list."
+      pl="Leroy Merlin, Castorama albo OBI, kiedy i tak jesteś w sklepie, a w Botlandzie nie ma. IKEA, kiedy klient chce coś, co już rozumie. Allegro tylko od nazwanego sprzedawcy, kiedy u pozostałych nie ma. Morele do zwykłej wtyczki albo kamery, rzadko jako pierwsze. AliExpress zostaje poza listą."
+      uk="Leroy Merlin, Castorama або OBI, коли ти й так у магазині, а в Botland немає. IKEA, коли клієнт хоче те, що вже розуміє. Allegro лише від названого продавця, коли в інших немає. Morele для звичайної розетки чи камери, рідко першим. AliExpress лишається поза списком."
+    />
+    <h3>Botland, the gaps</h3>
+    <p class="when">Botland, braki · Botland, прогалини</p>
+    <Tri
+      en="Water under the sink: Shelly Flood Gen4, a 2 m sensing cable, listed at 129,00 zł, and the product page says it is on order."
+      pl="Woda pod zlewem: Shelly Flood Gen4, przewód 2 m, na liście 129,00 zł, a strona produktu mówi, że jest na zamówienie."
+      uk="Вода під мийкою: Shelly Flood Gen4, кабель 2 м, у списку 129,00 zł, і сторінка товару каже, що під замовлення."
+    />
+    <Tri
+      en="A blind: Shelly Plus 2PM, listed at 114,90 zł. A shutter module with a button is listed at 155,00 zł. The standalone shutter price did not load."
+      pl="Roleta: Shelly Plus 2PM, na liście 114,90 zł. Sterownik rolety z przyciskiem jest na liście za 155,00 zł. Cena samego sterownika się nie wczytała."
+      uk="Жалюзі: Shelly Plus 2PM, у списку 114,90 zł. Модуль для жалюзі з кнопкою в списку за 155,00 zł. Ціна самого модуля не завантажилась."
+    />
+    <Tri
+      en="The switch on the wall, also from the phone: Shelly 1 Mini Gen4, behind the existing switch, listed at 74,90 zł."
+      pl="Włącznik na ścianie, także z telefonu: Shelly 1 Mini Gen4, za istniejącym włącznikiem, na liście 74,90 zł."
+      uk="Вимикач на стіні, також із телефона: Shelly 1 Mini Gen4, за наявним вимикачем, у списку 74,90 zł."
+    />
+    <Tri
+      en="A door or a window: the old Shelly sensor is withdrawn. BleBox openSensor is listed, but the price did not load. A price of 79,90 zł on that page runs through 18 December 2026, so do not treat it as the shelf price."
+      pl="Drzwi albo okno: stary czujnik Shelly jest wycofany. BleBox openSensor jest na liście, ale cena się nie wczytała. Cena 79,90 zł na tej stronie obowiązuje do 18 grudnia 2026, więc nie bierz jej za cenę z półki."
+      uk="Двері або вікно: старий датчик Shelly знято. BleBox openSensor є в списку, але ціна не завантажилась. Ціна 79,90 zł на тій сторінці діє до 18 грудня 2026, тож не бери її за ціну з полиці."
+    />
+  </section>
+
+  <section>
+    <h2>Something new</h2>
+    <p class="when">Coś nowego · Щось нове</p>
+    <Tri
+      en="Write the job in one sentence. Check Action. If that does not do it, check Shelly on Botland. If that is out of stock, check Leroy Merlin so you can buy it today."
+      pl="Napisz robotę jednym zdaniem. Sprawdź Action. Jeśli to nie wystarcza, sprawdź Shelly w Botlandzie. Jeśli nie ma na stanie, sprawdź Leroy Merlin, żeby kupić dzisiaj."
+      uk="Напиши роботу одним реченням. Перевір Action. Якщо цього не вистачає, перевір Shelly в Botland. Якщо немає в наявності, перевір Leroy Merlin, щоб купити сьогодні."
+    />
+    <Tri
+      en="Add it to the list only when it fits work you are already doing, the client still has the wall switch or one app, and there is a real price plus a labor figure. No cameras, no hub, and no whole-house system unless someone asks."
+      pl="Dopisz do listy tylko wtedy, kiedy pasuje do roboty, którą i tak robisz, klient dalej ma włącznik na ścianie albo jedną aplikację, i jest prawdziwa cena plus robocizna. Bez kamer, bez centrali i bez systemu na cały dom, chyba że ktoś o to poprosi."
+      uk="Додавай до списку лише тоді, коли це пасує до роботи, яку ти й так робиш, у клієнта лишається вимикач на стіні або один застосунок, і є справжня ціна плюс робота. Без камер, без хаба і без системи на весь дім, хіба хтось попросить."
+    />
+  </section>
+
+  <IotCatalogue audience="internal" />
+</Page>

@@ -1,0 +1,42 @@
+---
+import Tri from "./Tri.astro";
+import { clientPrice, groups, internalPrice, items, type Item } from "../data/iot";
+
+interface Props {
+  audience: "client" | "internal";
+}
+
+const { audience } = Astro.props;
+const price = audience === "client" ? clientPrice : internalPrice;
+
+const byGroup = new Map<Item["group"], Item[]>();
+for (const item of items) {
+  const list = byGroup.get(item.group) ?? [];
+  list.push(item);
+  byGroup.set(item.group, list);
+}
+---
+
+{
+  groups.map((group) => (
+    <section>
+      <h2>{group.title.en}</h2>
+      <p class="when">
+        {group.title.pl} · {group.title.uk}
+      </p>
+      {(byGroup.get(group.id) ?? []).map((item) => {
+        const line = price(item);
+        return (
+          <>
+            <h3>{item.title.en}</h3>
+            <p class="when">
+              {item.title.pl} · {item.title.uk}
+            </p>
+            <Tri en={item.body.en} pl={item.body.pl} uk={item.body.uk} />
+            <Tri en={line.en} pl={line.pl} uk={line.uk} />
+          </>
+        );
+      })}
+    </section>
+  ))
+}
