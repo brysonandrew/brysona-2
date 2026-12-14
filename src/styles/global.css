@@ -97,6 +97,14 @@ section p:last-child,
   margin-top: 1.4rem;
 }
 
+.lang {
+  margin: 1.15rem 0 0.2rem;
+  color: #9a948a;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 a {
   color: var(--link);
   text-decoration-line: underline;
